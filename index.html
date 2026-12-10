@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MEMBER BASE サポート</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><img src="icon.png" alt=""><p class="logo">MEMBER BASE</p><div class="sub">会員制動画 × 学習管理</div></header>
+<section class="card">
+<h1>サポート</h1>
+<p>MEMBER BASE は、スクールやサロンが会員向けの動画講座を届け、会員ごとの学習状況を確かめられる iPhone・iPad アプリです。動画は Vimeo に置いたまま再生し、会員の情報と学習の記録はスクールの持ち主の iCloud に保存されます。開発者のサーバーはありません。</p>
+
+<h2>料金</h2>
+<ul>
+<li>無料：会員10人まで、動画・コース・お知らせ・学習状況の確認など主な機能すべて。広告はありません。</li>
+<li>Pro 2,400円（買い切り）：会員数の上限がなくなります。スクールの持ち主が購入すると、そのスクール全体で有効になります。</li>
+<li>応援 160円・500円（機能は変わりません）。</li>
+</ul>
+
+<h2>はじめ方（スクールの持ち主）</h2>
+<ol>
+<li>iPhone の「設定」で iCloud にサインインします。</li>
+<li>アプリで「スクールを作る」を選び、名前と色を決めます。</li>
+<li>「管理 → 動画管理」で Vimeo の動画の URL を貼るか、「Vimeo から一括取り込み」でまとめて登録します。</li>
+<li>「管理 → 招待」で招待リンクを作り、会員に送ります。参加した会員は承認すると使えるようになります。</li>
+</ol>
+
+<h2>会員として参加するには</h2>
+<p>スクールから届いた招待リンクを iPhone で開き、「参加」を押してください。iCloud へのサインインが必要です。承認されると動画を見られるようになります。</p>
+
+<h2>Vimeo の一括取り込み・アクセストークン</h2>
+<p>Vimeo の開発者ページ（developer.vimeo.com/apps）でアプリを作り、「Generate Access Token」で「Authenticated (you)」を選び、権限「Public」「Private」を付けて作成します。トークンは本アプリの入力欄に入れてください。トークンはその端末のキーチェーンにだけ保存され、iCloud や他の会員には送られません。トークンを他の人に送らないでください。</p>
+
+<h2>動画が再生されない</h2>
+<ul>
+<li>Vimeo の動画の「埋め込み」設定が「どこでも」になっているか確認してください。</li>
+<li>「特定のドメイン」に制限している場合は <code>nyaro2860-crypto.github.io</code> を追加するか、「管理 → スクール設定」の「埋め込みドメイン」に許可済みのドメインを入れてください。</li>
+<li>非公開リンク（URL の最後に英数字が付くもの）は、その URL のまま登録してください。</li>
+</ul>
+
+<h2>学習状況について</h2>
+<p>学習状況は、動画を続けて再生した時間をもとにした目安です。早送りした部分は数えません。完了の基準（初期値 90%）は「管理 → スクール設定」の「完了判定」で変えられます。</p>
+
+<h2>購入したものが戻らない</h2>
+<p>同じ Apple アカウントでサインインし、右上の人のマーク（マイページ）→「Pro・応援」の「購入を復元」を押してください。</p>
+
+<h2>お問い合わせ</h2>
+<p><a href="mailto:thenexeed318@gmail.com">thenexeed318@gmail.com</a><br><small>会員の個人情報（お名前など）は書かずにお送りください。</small></p>
+</section>
+
+<nav><a href="privacy.html">プライバシーポリシー</a></nav>
+</main>
+</body>
+</html>

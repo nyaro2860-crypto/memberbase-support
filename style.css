@@ -1,0 +1,20 @@
+:root { --ink: #e9edf6; --soft: #a3abc0; --accent: #cfd8ea; --line: rgba(220,228,245,.22); --chrome: linear-gradient(180deg,#fff 0%,#c9d3e6 35%,#5b6478 50%,#1a1d27 53%,#8d8078 62%,#efe9e4 100%); }
+*, *::before, *::after { box-sizing: border-box; }
+p, li { overflow-wrap: anywhere; }
+body { margin: 0; color: var(--ink); line-height: 1.85;
+  background: radial-gradient(ellipse at 50% 0%, #2a3354 0%, #0d1020 55%, #05070f 100%) fixed;
+  font-family: -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 56px; }
+header { text-align: center; margin-bottom: 22px; }
+header img { width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 10px 28px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.18); }
+header .logo { font-size: 2rem; font-weight: 800; letter-spacing: .28em; margin: 12px 0 0;
+  background: var(--chrome); -webkit-background-clip: text; background-clip: text; color: transparent; }
+header .sub { letter-spacing: .3em; color: var(--soft); font-size: .72rem; }
+h1 { font-size: 1.3rem; padding-bottom: 6px; border-bottom: 1px solid; border-image: linear-gradient(90deg,#fff,#7d879e,transparent) 1; }
+h2 { font-size: 1.02rem; margin-top: 26px; color: var(--accent); }
+section.card { background: linear-gradient(180deg, rgba(40,46,70,.72), rgba(14,16,28,.78)); border: 1px solid var(--line); border-radius: 22px;
+  padding: 4px 20px 18px; box-shadow: inset 0 1px 0 rgba(255,255,255,.28), 0 12px 32px rgba(0,0,0,.45); backdrop-filter: blur(8px); }
+small { color: var(--soft); }
+a { color: #bcd7ff; }
+nav { text-align: center; margin-top: 28px; font-size: .9rem; }
+ul { padding-left: 1.2em; }
